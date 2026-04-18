@@ -2,6 +2,10 @@
 
 # Write a shell script that counts from X to Y (supporting both cases where Y>=X and Y<=X) and displays the output on the screen
 
+# How to use
+# ./8-4-2.sh <number> <number>
+
+# example
 # ./8-4-2.sh 1 5
 
 x=$1
